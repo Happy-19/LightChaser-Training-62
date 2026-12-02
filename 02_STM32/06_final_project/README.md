@@ -78,11 +78,11 @@
 
 
 面包板照片如下：
-![alt text](line.jpg)
+![alt text](line-1.jpg)
 
 ## 4. 实现思路
 系统框图：
-![alt text](system.jpg)
+![alt text](system-1.jpg)
 
 主循环 / 状态机怎么组织：
 
